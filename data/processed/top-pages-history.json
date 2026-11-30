@@ -1,15 +1,6 @@
 {
   "weeks": [
     {
-      "weekStart": "2026-08-29",
-      "pages": [
-        {
-          "page": "/ko/beer/hydrometer-temperature-correction/",
-          "clicks": 1
-        }
-      ]
-    },
-    {
       "weekStart": "2026-09-05",
       "pages": [
         {
@@ -188,6 +179,19 @@
         },
         {
           "page": "/ko/travel/flight-delay-compensation/",
+          "clicks": 1
+        }
+      ]
+    },
+    {
+      "weekStart": "2026-11-21",
+      "pages": [
+        {
+          "page": "/baby/temperament-quiz/",
+          "clicks": 2
+        },
+        {
+          "page": "/baby/height-predictor/",
           "clicks": 1
         }
       ]

@@ -111,6 +111,14 @@
       "firstProposedAt": "2026-11-23",
       "status": "pending",
       "lastReminderAt": "2026-11-23"
+    },
+    {
+      "id": "improvement-baby-sleep-schedule",
+      "type": "improvement",
+      "target": "/baby/sleep-schedule/",
+      "firstProposedAt": "2026-11-30",
+      "status": "pending",
+      "lastReminderAt": "2026-11-30"
     }
   ]
 }

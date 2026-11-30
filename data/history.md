@@ -42,3 +42,5 @@
 2026년 11월 2주차: 자동 스펙 처리 — 거절: improvement /ko/fun/chiikawa-personality-test/result/pochette-armor/ (이탈률 20%·5세션, 문제 신호 아님) / 기록 삭제: improvement /fun/chiikawa-personality-test/, /ko/fun/chiikawa-personality-test/ (없는 버튼 결함 전제·출시 직후, 데이터가 쌓이면 다시 제안 가능) / 대기 유지: growth /ko/travel/layover-connection-calculator/ / 리포트 구조 변경: 사실은 코드가 작성하고 AI 주장은 근거 검사를 통과해야 발행 (docs/report-quality-pipeline.md)
 
 2026년 11월 3주차: 클릭 3→5건, 노출 305회, 세션 47→10건 / 클릭 발생: /ko/travel/layover-connection-calculator/ 3·/baby/temperament-quiz/ 1·/ko/travel/flight-delay-compensation/ 1 / (자동 생성 — 집계값만 기록, 해석과 결정은 /report-review에서 보완)
+
+2026년 11월 4주차: 클릭 5→3건, 노출 461회, 세션 10→60건 / 클릭 발생: /baby/temperament-quiz/ 2·/baby/height-predictor/ 1 / (자동 생성 — 집계값만 기록, 해석과 결정은 /report-review에서 보완)
