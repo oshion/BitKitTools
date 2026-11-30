@@ -1,0 +1,145 @@
+{
+  "week": "2026-W36",
+  "dateRange": {
+    "start": "2026-08-31",
+    "end": "2026-08-31"
+  },
+  "totalSessions": 0,
+  "totalGscImpressions": 73,
+  "totalGscClicks": 1,
+  "avgGscPosition": 63.71232876712329,
+  "topPages": [
+    {
+      "path": "/beer/homebrew-recipe-calculator/",
+      "sessions": 0,
+      "gscImpressions": 16,
+      "gscClicks": 0,
+      "gscAvgPosition": 74.375
+    },
+    {
+      "path": "/beer/hydrometer-temperature-correction/",
+      "sessions": 0,
+      "gscImpressions": 16,
+      "gscClicks": 0,
+      "gscAvgPosition": 76.5625
+    },
+    {
+      "path": "/beer/standard-drinks-calculator/",
+      "sessions": 0,
+      "gscImpressions": 13,
+      "gscClicks": 0,
+      "gscAvgPosition": 75.46153846153847
+    },
+    {
+      "path": "/travel/layover-connection-calculator/",
+      "sessions": 0,
+      "gscImpressions": 12,
+      "gscClicks": 0,
+      "gscAvgPosition": 25.333333333333332
+    },
+    {
+      "path": "/baby/height-predictor/",
+      "sessions": 0,
+      "gscImpressions": 6,
+      "gscClicks": 0,
+      "gscAvgPosition": 71.83333333333333
+    },
+    {
+      "path": "/beer/bac-calculator/",
+      "sessions": 0,
+      "gscImpressions": 3,
+      "gscClicks": 0,
+      "gscAvgPosition": 69.33333333333333
+    },
+    {
+      "path": "/baby/temperament-quiz/",
+      "sessions": 0,
+      "gscImpressions": 2,
+      "gscClicks": 0,
+      "gscAvgPosition": 34
+    },
+    {
+      "path": "/baby/growth-percentile/",
+      "sessions": 0,
+      "gscImpressions": 1,
+      "gscClicks": 0,
+      "gscAvgPosition": 60
+    },
+    {
+      "path": "/developer/json-to-sql/",
+      "sessions": 0,
+      "gscImpressions": 1,
+      "gscClicks": 0,
+      "gscAvgPosition": 62
+    },
+    {
+      "path": "/ko/beer/hydrometer-temperature-correction/",
+      "sessions": 0,
+      "gscImpressions": 1,
+      "gscClicks": 1,
+      "gscAvgPosition": 2
+    }
+  ],
+  "topQueries": [
+    {
+      "query": "hydrometer calibration chart",
+      "impressions": 2,
+      "clicks": 0,
+      "avgPosition": 80
+    },
+    {
+      "query": "standard drinking calculator",
+      "impressions": 2,
+      "clicks": 0,
+      "avgPosition": 80.5
+    },
+    {
+      "query": "standard drinks calculator australia",
+      "impressions": 2,
+      "clicks": 0,
+      "avgPosition": 84.5
+    },
+    {
+      "query": "abv calculator from gravity",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 69
+    },
+    {
+      "query": "abv calculator gravity",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 79
+    },
+    {
+      "query": "abv calculator og fg",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 62
+    },
+    {
+      "query": "abv temperature correction",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 66
+    },
+    {
+      "query": "alcohol calculator gravity",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 83
+    },
+    {
+      "query": "blood alcohol concentration calculator",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 149
+    },
+    {
+      "query": "brix temp correction",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 85
+    }
+  ]
+}
