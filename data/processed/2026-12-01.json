@@ -222,6 +222,16 @@
       "position": 87
     },
     {
+      "query": "beer hydrometer calculator",
+      "page": "/beer/",
+      "country": "bra",
+      "device": "MOBILE",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 67
+    },
+    {
       "query": "beer standard drink calculator",
       "page": "/beer/standard-drinks-calculator/",
       "country": "aus",
@@ -430,6 +440,16 @@
       "clicks": 0,
       "ctr": 0,
       "position": 91
+    },
+    {
+      "query": "sg correction for temperature",
+      "page": "/beer/hydrometer-temperature-correction/",
+      "country": "mar",
+      "device": "MOBILE",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 92
     },
     {
       "query": "sg temp",
