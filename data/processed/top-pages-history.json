@@ -1,19 +1,6 @@
 {
   "weeks": [
     {
-      "weekStart": "2026-09-05",
-      "pages": [
-        {
-          "page": "/baby/temperament-quiz/",
-          "clicks": 1
-        },
-        {
-          "page": "/ko/beer/hydrometer-temperature-correction/",
-          "clicks": 1
-        }
-      ]
-    },
-    {
       "weekStart": "2026-09-12",
       "pages": [
         {
@@ -192,6 +179,27 @@
         },
         {
           "page": "/baby/height-predictor/",
+          "clicks": 1
+        }
+      ]
+    },
+    {
+      "weekStart": "2026-11-28",
+      "pages": [
+        {
+          "page": "/baby/temperament-quiz/",
+          "clicks": 2
+        },
+        {
+          "page": "/ko/travel/layover-connection-calculator/",
+          "clicks": 1
+        },
+        {
+          "page": "/travel/layover-connection-calculator/",
+          "clicks": 1
+        },
+        {
+          "page": "/travel/visa-requirement-checker/",
           "clicks": 1
         }
       ]

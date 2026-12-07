@@ -1,11 +1,6 @@
 {
   "weeks": [
     {
-      "weekStart": "2026-09-05",
-      "organicSessions": 0,
-      "organicClicks": 2
-    },
-    {
       "weekStart": "2026-09-12",
       "organicSessions": 0,
       "organicClicks": 3
@@ -59,6 +54,11 @@
       "weekStart": "2026-11-21",
       "organicSessions": 60,
       "organicClicks": 3
+    },
+    {
+      "weekStart": "2026-11-28",
+      "organicSessions": 31,
+      "organicClicks": 5
     }
   ]
 }

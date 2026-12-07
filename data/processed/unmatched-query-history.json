@@ -1,10 +1,6 @@
 {
   "weeks": [
     {
-      "weekStart": "2026-09-05",
-      "queries": []
-    },
-    {
       "weekStart": "2026-09-12",
       "queries": []
     },
@@ -46,6 +42,10 @@
     },
     {
       "weekStart": "2026-11-21",
+      "queries": []
+    },
+    {
+      "weekStart": "2026-11-28",
       "queries": []
     }
   ]
