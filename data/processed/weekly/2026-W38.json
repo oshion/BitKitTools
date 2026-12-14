@@ -1,0 +1,145 @@
+{
+  "week": "2026-W38",
+  "dateRange": {
+    "start": "2026-09-14",
+    "end": "2026-09-14"
+  },
+  "totalSessions": 0,
+  "totalGscImpressions": 48,
+  "totalGscClicks": 0,
+  "avgGscPosition": 55.479166666666664,
+  "topPages": [
+    {
+      "path": "/beer/homebrew-recipe-calculator/",
+      "sessions": 0,
+      "gscImpressions": 21,
+      "gscClicks": 0,
+      "gscAvgPosition": 77.0952380952381
+    },
+    {
+      "path": "/travel/layover-connection-calculator/",
+      "sessions": 0,
+      "gscImpressions": 6,
+      "gscClicks": 0,
+      "gscAvgPosition": 39.166666666666664
+    },
+    {
+      "path": "/baby/height-predictor/",
+      "sessions": 0,
+      "gscImpressions": 4,
+      "gscClicks": 0,
+      "gscAvgPosition": 9
+    },
+    {
+      "path": "/beer/standard-drinks-calculator/",
+      "sessions": 0,
+      "gscImpressions": 4,
+      "gscClicks": 0,
+      "gscAvgPosition": 82.25
+    },
+    {
+      "path": "/beer/hydrometer-temperature-correction/",
+      "sessions": 0,
+      "gscImpressions": 2,
+      "gscClicks": 0,
+      "gscAvgPosition": 51
+    },
+    {
+      "path": "/ko/developer/jwt-decoder/",
+      "sessions": 0,
+      "gscImpressions": 2,
+      "gscClicks": 0,
+      "gscAvgPosition": 76
+    },
+    {
+      "path": "/ko/travel/layover-connection-calculator/",
+      "sessions": 0,
+      "gscImpressions": 2,
+      "gscClicks": 0,
+      "gscAvgPosition": 7.5
+    },
+    {
+      "path": "/baby/growth-percentile/",
+      "sessions": 0,
+      "gscImpressions": 1,
+      "gscClicks": 0,
+      "gscAvgPosition": 62
+    },
+    {
+      "path": "/baby/temperament-quiz/",
+      "sessions": 0,
+      "gscImpressions": 1,
+      "gscClicks": 0,
+      "gscAvgPosition": 8
+    },
+    {
+      "path": "/beer/bac-calculator/",
+      "sessions": 0,
+      "gscImpressions": 1,
+      "gscClicks": 0,
+      "gscAvgPosition": 6
+    }
+  ],
+  "topQueries": [
+    {
+      "query": "og calculator extract",
+      "impressions": 9,
+      "clicks": 0,
+      "avgPosition": 77.55555555555556
+    },
+    {
+      "query": "abv calculator beer",
+      "impressions": 3,
+      "clicks": 0,
+      "avgPosition": 72.66666666666667
+    },
+    {
+      "query": "alcohol percentage calculator",
+      "impressions": 2,
+      "clicks": 0,
+      "avgPosition": 83
+    },
+    {
+      "query": "calculate abv of beer",
+      "impressions": 2,
+      "clicks": 0,
+      "avgPosition": 83
+    },
+    {
+      "query": "flight connection times data",
+      "impressions": 2,
+      "clicks": 0,
+      "avgPosition": 69.5
+    },
+    {
+      "query": "jwt 디코딩",
+      "impressions": 2,
+      "clicks": 0,
+      "avgPosition": 76
+    },
+    {
+      "query": "airport connection times data",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 68
+    },
+    {
+      "query": "alcohol calculator",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 75
+    },
+    {
+      "query": "alcohol calculator homebrew",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 83
+    },
+    {
+      "query": "alcohol content calculator gravity",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 84
+    }
+  ]
+}
