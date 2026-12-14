@@ -1,15 +1,6 @@
 {
   "weeks": [
     {
-      "weekStart": "2026-09-12",
-      "pages": [
-        {
-          "page": "/ko/beer/hydrometer-temperature-correction/",
-          "clicks": 3
-        }
-      ]
-    },
-    {
       "weekStart": "2026-09-19",
       "pages": [
         {
@@ -200,6 +191,19 @@
         },
         {
           "page": "/travel/visa-requirement-checker/",
+          "clicks": 1
+        }
+      ]
+    },
+    {
+      "weekStart": "2026-12-05",
+      "pages": [
+        {
+          "page": "/baby/temperament-quiz/",
+          "clicks": 2
+        },
+        {
+          "page": "/travel/layover-connection-calculator/",
           "clicks": 1
         }
       ]
