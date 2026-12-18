@@ -2,54 +2,54 @@
   "https://bitkittools.com/developer/jwt-decoder": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-17T09:03:29.091Z"
+    "lastCheckedAt": "2026-12-18T08:59:09.970Z"
   },
   "https://bitkittools.com/ko/developer/jwt-decoder": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-17T09:03:35.468Z"
+    "lastCheckedAt": "2026-12-18T08:59:16.118Z"
   },
   "https://bitkittools.com/beer/hydrometer-temperature-correction": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-17T09:03:41.840Z"
+    "lastCheckedAt": "2026-12-18T08:59:22.510Z"
   },
   "https://bitkittools.com/ko/beer/hydrometer-temperature-correction": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-17T09:03:48.225Z"
+    "lastCheckedAt": "2026-12-18T08:59:28.671Z"
   },
   "https://bitkittools.com/beer/standard-drinks-calculator": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-17T09:03:54.600Z"
+    "lastCheckedAt": "2026-12-18T08:59:34.825Z"
   },
   "https://bitkittools.com/ko/beer/standard-drinks-calculator": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-17T09:04:00.972Z"
+    "lastCheckedAt": "2026-12-18T08:59:40.979Z"
   },
   "https://bitkittools.com/travel/layover-connection-calculator": {
     "verdict": "NEUTRAL",
     "coverageState": "Page with redirect",
-    "lastCheckedAt": "2026-12-17T09:04:07.340Z",
-    "lastCrawlTime": "2026-11-24T20:24:21Z"
+    "lastCheckedAt": "2026-12-18T08:59:47.146Z",
+    "lastCrawlTime": "2026-12-18T00:18:55Z"
   },
   "https://bitkittools.com/ko/travel/layover-connection-calculator": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-17T09:04:13.727Z"
+    "lastCheckedAt": "2026-12-18T08:59:53.525Z"
   },
   "https://bitkittools.com/travel/jetlag-recovery-calculator": {
     "verdict": "NEUTRAL",
     "coverageState": "Page with redirect",
-    "lastCheckedAt": "2026-12-17T09:04:20.102Z",
+    "lastCheckedAt": "2026-12-18T08:59:59.711Z",
     "lastCrawlTime": "2026-11-29T18:37:53Z"
   },
   "https://bitkittools.com/ko/travel/jetlag-recovery-calculator": {
     "verdict": "NEUTRAL",
     "coverageState": "Page with redirect",
-    "lastCheckedAt": "2026-12-17T09:04:26.497Z",
+    "lastCheckedAt": "2026-12-18T09:00:05.859Z",
     "lastCrawlTime": "2026-12-14T19:55:20Z"
   },
   "https://bitkittools.com/developer/json-to-sql": {
@@ -61,16 +61,16 @@
   "https://bitkittools.com/ko/developer/json-to-sql": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-17T09:04:32.867Z"
+    "lastCheckedAt": "2026-12-18T09:00:12.027Z"
   },
   "https://bitkittools.com/fun/chiikawa-personality-test": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-17T09:04:39.236Z"
+    "lastCheckedAt": "2026-12-18T09:00:18.262Z"
   },
   "https://bitkittools.com/ko/fun/chiikawa-personality-test": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-17T09:04:45.714Z"
+    "lastCheckedAt": "2026-12-18T09:00:24.450Z"
   }
 }
