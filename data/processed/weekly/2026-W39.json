@@ -1,0 +1,145 @@
+{
+  "week": "2026-W39",
+  "dateRange": {
+    "start": "2026-09-21",
+    "end": "2026-09-21"
+  },
+  "totalSessions": 0,
+  "totalGscImpressions": 45,
+  "totalGscClicks": 0,
+  "avgGscPosition": 37.93333333333333,
+  "topPages": [
+    {
+      "path": "/beer/homebrew-recipe-calculator/",
+      "sessions": 0,
+      "gscImpressions": 10,
+      "gscClicks": 0,
+      "gscAvgPosition": 76.9
+    },
+    {
+      "path": "/travel/layover-connection-calculator/",
+      "sessions": 0,
+      "gscImpressions": 10,
+      "gscClicks": 0,
+      "gscAvgPosition": 31.6
+    },
+    {
+      "path": "/baby/height-predictor/",
+      "sessions": 0,
+      "gscImpressions": 5,
+      "gscClicks": 0,
+      "gscAvgPosition": 4.8
+    },
+    {
+      "path": "/beer/hydrometer-temperature-correction/",
+      "sessions": 0,
+      "gscImpressions": 4,
+      "gscClicks": 0,
+      "gscAvgPosition": 44.5
+    },
+    {
+      "path": "/baby/temperament-quiz/",
+      "sessions": 0,
+      "gscImpressions": 2,
+      "gscClicks": 0,
+      "gscAvgPosition": 18
+    },
+    {
+      "path": "/ko/baby/height-predictor/",
+      "sessions": 0,
+      "gscImpressions": 2,
+      "gscClicks": 0,
+      "gscAvgPosition": 38
+    },
+    {
+      "path": "/ko/beer/hydrometer-temperature-correction/",
+      "sessions": 0,
+      "gscImpressions": 2,
+      "gscClicks": 0,
+      "gscAvgPosition": 5.5
+    },
+    {
+      "path": "/ko/developer/jwt-decoder/",
+      "sessions": 0,
+      "gscImpressions": 2,
+      "gscClicks": 0,
+      "gscAvgPosition": 58
+    },
+    {
+      "path": "/baby/growth-percentile/",
+      "sessions": 0,
+      "gscImpressions": 1,
+      "gscClicks": 0,
+      "gscAvgPosition": 9
+    },
+    {
+      "path": "/beer/bac-calculator/",
+      "sessions": 0,
+      "gscImpressions": 1,
+      "gscClicks": 0,
+      "gscAvgPosition": 9
+    }
+  ],
+  "topQueries": [
+    {
+      "query": "extract og calculator",
+      "impressions": 4,
+      "clicks": 0,
+      "avgPosition": 76.5
+    },
+    {
+      "query": "flight connection times data",
+      "impressions": 3,
+      "clicks": 0,
+      "avgPosition": 63
+    },
+    {
+      "query": "9 temperament traits quiz",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 19
+    },
+    {
+      "query": "abv calculator beer",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 79
+    },
+    {
+      "query": "airport connection times data",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 76
+    },
+    {
+      "query": "alcohol calculator",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 79
+    },
+    {
+      "query": "alcohol gravity calculator",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 82
+    },
+    {
+      "query": "calculate og",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 76
+    },
+    {
+      "query": "child temperament quiz",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 17
+    },
+    {
+      "query": "eu261",
+      "impressions": 1,
+      "clicks": 0,
+      "avgPosition": 53
+    }
+  ]
+}
