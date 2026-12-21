@@ -48,3 +48,5 @@
 2026년 12월 1주차: 클릭 3→5건, 노출 741회, 세션 60→31건 / 클릭 발생: /baby/temperament-quiz/ 2·/ko/travel/layover-connection-calculator/ 1·/travel/layover-connection-calculator/ 1·/travel/visa-requirement-checker/ 1 / (자동 생성 — 집계값만 기록, 해석과 결정은 /report-review에서 보완)
 
 2026년 12월 2주차: 클릭 5→3건, 노출 729회, 세션 31→29건 / 클릭 발생: /baby/temperament-quiz/ 2·/travel/layover-connection-calculator/ 1 / (자동 생성 — 집계값만 기록, 해석과 결정은 /report-review에서 보완)
+
+2026년 12월 3주차: 클릭 3→2건, 노출 858회, 세션 29→32건 / 클릭 발생: /baby/temperament-quiz/ 1·/ko/beer/hydrometer-temperature-correction/ 1 / (자동 생성 — 집계값만 기록, 해석과 결정은 /report-review에서 보완)
