@@ -2,18 +2,15 @@
   "dimensionHeaders": [
     {
       "name": "pagePath"
-    },
-    {
-      "name": "eventName"
     }
   ],
   "metricHeaders": [
     {
-      "name": "sessions",
-      "type": "TYPE_INTEGER"
+      "name": "bounceRate",
+      "type": "TYPE_FLOAT"
     },
     {
-      "name": "eventCount",
+      "name": "sessions",
       "type": "TYPE_INTEGER"
     }
   ],
@@ -21,10 +18,37 @@
     {
       "dimensionValues": [
         {
-          "value": "/"
+          "value": "/beer/bac-calculator/"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "1"
         },
         {
-          "value": "first_visit"
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "/beer/standard-drinks-calculator/"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "1"
+        },
+        {
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "/developer/json-to-sql/"
         }
       ],
       "metricValues": [
@@ -40,50 +64,11 @@
       "dimensionValues": [
         {
           "value": "/"
-        },
-        {
-          "value": "page_view"
         }
       ],
       "metricValues": [
         {
-          "value": "1"
-        },
-        {
-          "value": "2"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/"
-        },
-        {
-          "value": "session_start"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
-        },
-        {
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/"
-        },
-        {
-          "value": "user_engagement"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
+          "value": "0"
         },
         {
           "value": "1"
