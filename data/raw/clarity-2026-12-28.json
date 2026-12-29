@@ -1,34 +1,26 @@
 {
-  "collectedAt": "2026-10-30T09:13:16.773Z",
-  "collectionDate": "2026-10-29",
+  "collectedAt": "2026-12-29T10:12:57.452Z",
+  "collectionDate": "2026-12-28",
   "note": "Clarity Data Export API returns rolling last-24h aggregates; specific calendar-date queries are not supported by the API.",
   "data": [
     {
       "metricName": "DeadClickCount",
       "information": [
         {
-          "sessionsCount": 2,
+          "sessionsCount": 9,
           "sessionsWithMetricPercentage": 0,
           "sessionsWithoutMetricPercentage": 100,
           "pagesViews": 0,
           "subTotal": 0,
-          "Url": "https://bitkittools.com/travel/layover-connection-calculator/"
+          "Url": "https://bitkittools.com/"
         },
         {
           "sessionsCount": 1,
           "sessionsWithMetricPercentage": 100,
           "sessionsWithoutMetricPercentage": 0,
-          "pagesViews": 2,
-          "subTotal": 2,
+          "pagesViews": 1,
+          "subTotal": 9,
           "Url": "https://bitkittools.com/ko/travel/layover-connection-calculator/"
-        },
-        {
-          "sessionsCount": 1,
-          "sessionsWithMetricPercentage": 0,
-          "sessionsWithoutMetricPercentage": 100,
-          "pagesViews": 0,
-          "subTotal": 0,
-          "Url": "https://bitkittools.com/baby/temperament-quiz/"
         }
       ]
     },
@@ -36,12 +28,12 @@
       "metricName": "ExcessiveScroll",
       "information": [
         {
-          "sessionsCount": 2,
+          "sessionsCount": 9,
           "sessionsWithMetricPercentage": 0,
           "sessionsWithoutMetricPercentage": 100,
           "pagesViews": 0,
           "subTotal": 0,
-          "Url": "https://bitkittools.com/travel/layover-connection-calculator/"
+          "Url": "https://bitkittools.com/"
         },
         {
           "sessionsCount": 1,
@@ -50,14 +42,6 @@
           "pagesViews": 0,
           "subTotal": 0,
           "Url": "https://bitkittools.com/ko/travel/layover-connection-calculator/"
-        },
-        {
-          "sessionsCount": 1,
-          "sessionsWithMetricPercentage": 0,
-          "sessionsWithoutMetricPercentage": 100,
-          "pagesViews": 0,
-          "subTotal": 0,
-          "Url": "https://bitkittools.com/baby/temperament-quiz/"
         }
       ]
     },
@@ -65,12 +49,12 @@
       "metricName": "RageClickCount",
       "information": [
         {
-          "sessionsCount": 2,
+          "sessionsCount": 9,
           "sessionsWithMetricPercentage": 0,
           "sessionsWithoutMetricPercentage": 100,
           "pagesViews": 0,
           "subTotal": 0,
-          "Url": "https://bitkittools.com/travel/layover-connection-calculator/"
+          "Url": "https://bitkittools.com/"
         },
         {
           "sessionsCount": 1,
@@ -79,14 +63,6 @@
           "pagesViews": 0,
           "subTotal": 0,
           "Url": "https://bitkittools.com/ko/travel/layover-connection-calculator/"
-        },
-        {
-          "sessionsCount": 1,
-          "sessionsWithMetricPercentage": 0,
-          "sessionsWithoutMetricPercentage": 100,
-          "pagesViews": 0,
-          "subTotal": 0,
-          "Url": "https://bitkittools.com/baby/temperament-quiz/"
         }
       ]
     },
@@ -94,28 +70,20 @@
       "metricName": "QuickbackClick",
       "information": [
         {
-          "sessionsCount": 2,
+          "sessionsCount": 9,
           "sessionsWithMetricPercentage": 0,
           "sessionsWithoutMetricPercentage": 100,
           "pagesViews": 0,
           "subTotal": 0,
-          "Url": "https://bitkittools.com/travel/layover-connection-calculator/"
+          "Url": "https://bitkittools.com/"
         },
         {
           "sessionsCount": 1,
-          "sessionsWithMetricPercentage": 100,
-          "sessionsWithoutMetricPercentage": 0,
-          "pagesViews": 1,
-          "subTotal": 1,
+          "sessionsWithMetricPercentage": 0,
+          "sessionsWithoutMetricPercentage": 100,
+          "pagesViews": 0,
+          "subTotal": 0,
           "Url": "https://bitkittools.com/ko/travel/layover-connection-calculator/"
-        },
-        {
-          "sessionsCount": 1,
-          "sessionsWithMetricPercentage": 0,
-          "sessionsWithoutMetricPercentage": 100,
-          "pagesViews": 0,
-          "subTotal": 0,
-          "Url": "https://bitkittools.com/baby/temperament-quiz/"
         }
       ]
     },
@@ -123,12 +91,12 @@
       "metricName": "ScriptErrorCount",
       "information": [
         {
-          "sessionsCount": 2,
+          "sessionsCount": 9,
           "sessionsWithMetricPercentage": 0,
           "sessionsWithoutMetricPercentage": 100,
           "pagesViews": 0,
           "subTotal": 0,
-          "Url": "https://bitkittools.com/travel/layover-connection-calculator/"
+          "Url": "https://bitkittools.com/"
         },
         {
           "sessionsCount": 1,
@@ -137,14 +105,6 @@
           "pagesViews": 0,
           "subTotal": 0,
           "Url": "https://bitkittools.com/ko/travel/layover-connection-calculator/"
-        },
-        {
-          "sessionsCount": 1,
-          "sessionsWithMetricPercentage": 0,
-          "sessionsWithoutMetricPercentage": 100,
-          "pagesViews": 0,
-          "subTotal": 0,
-          "Url": "https://bitkittools.com/baby/temperament-quiz/"
         }
       ]
     },
@@ -152,12 +112,12 @@
       "metricName": "ErrorClickCount",
       "information": [
         {
-          "sessionsCount": 2,
+          "sessionsCount": 9,
           "sessionsWithMetricPercentage": 0,
           "sessionsWithoutMetricPercentage": 100,
           "pagesViews": 0,
           "subTotal": 0,
-          "Url": "https://bitkittools.com/travel/layover-connection-calculator/"
+          "Url": "https://bitkittools.com/"
         },
         {
           "sessionsCount": 1,
@@ -166,14 +126,6 @@
           "pagesViews": 0,
           "subTotal": 0,
           "Url": "https://bitkittools.com/ko/travel/layover-connection-calculator/"
-        },
-        {
-          "sessionsCount": 1,
-          "sessionsWithMetricPercentage": 0,
-          "sessionsWithoutMetricPercentage": 100,
-          "pagesViews": 0,
-          "subTotal": 0,
-          "Url": "https://bitkittools.com/baby/temperament-quiz/"
         }
       ]
     },
@@ -181,16 +133,12 @@
       "metricName": "ScrollDepth",
       "information": [
         {
-          "averageScrollDepth": 32,
-          "Url": "https://bitkittools.com/travel/layover-connection-calculator/"
+          "averageScrollDepth": 40,
+          "Url": "https://bitkittools.com/"
         },
         {
-          "averageScrollDepth": 62.5,
+          "averageScrollDepth": 75,
           "Url": "https://bitkittools.com/ko/travel/layover-connection-calculator/"
-        },
-        {
-          "averageScrollDepth": 22,
-          "Url": "https://bitkittools.com/baby/temperament-quiz/"
         }
       ]
     },
@@ -198,25 +146,18 @@
       "metricName": "Traffic",
       "information": [
         {
-          "totalSessionCount": 2,
+          "totalSessionCount": 9,
           "totalBotSessionCount": 0,
-          "distinctUserCount": 2,
-          "pagesPerSessionPercentage": 2,
-          "Url": "https://bitkittools.com/travel/layover-connection-calculator/"
+          "distinctUserCount": 9,
+          "pagesPerSessionPercentage": 1,
+          "Url": "https://bitkittools.com/"
         },
         {
           "totalSessionCount": 1,
-          "totalBotSessionCount": 0,
-          "distinctUserCount": 1,
-          "pagesPerSessionPercentage": 3,
-          "Url": "https://bitkittools.com/ko/travel/layover-connection-calculator/"
-        },
-        {
-          "totalSessionCount": 1,
-          "totalBotSessionCount": 0,
+          "totalBotSessionCount": 1,
           "distinctUserCount": 1,
           "pagesPerSessionPercentage": 1,
-          "Url": "https://bitkittools.com/baby/temperament-quiz/"
+          "Url": "https://bitkittools.com/ko/travel/layover-connection-calculator/"
         }
       ]
     },
@@ -226,17 +167,12 @@
         {
           "totalTime": 9,
           "activeTime": 9,
-          "Url": "https://bitkittools.com/travel/layover-connection-calculator/"
+          "Url": "https://bitkittools.com/"
         },
         {
-          "totalTime": 400,
-          "activeTime": 42,
+          "totalTime": 96,
+          "activeTime": 96,
           "Url": "https://bitkittools.com/ko/travel/layover-connection-calculator/"
-        },
-        {
-          "totalTime": 559,
-          "activeTime": 392,
-          "Url": "https://bitkittools.com/baby/temperament-quiz/"
         }
       ]
     }
