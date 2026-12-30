@@ -21,7 +21,8 @@ import type { CtrAnomaly } from './lib/detectCtrAnomalies'
 import type { HighBouncePage } from './lib/aggregateWeeklyReport'
 import type { ProposalLog } from './lib/proposalTracking'
 import { findPendingProposal, findRejectedProposal, weeksPending } from './lib/proposalTracking'
-import { buildSpecHistorySection } from './lib/specHistorySection'
+import type { ActionLog } from './lib/detectStagnation'
+import { buildDeployedChangesSection, buildSpecHistorySection } from './lib/specHistorySection'
 import { toolsConfig } from '../src/lib/config/tools-config'
 import { describeAnthropicResponse, extractAnthropicText, isTruncated } from './lib/anthropicResponse'
 
@@ -236,7 +237,8 @@ export function selectImprovementCandidates(
  */
 export function buildImprovementSpecPrompt(
   candidate: ImprovementSpecCandidate,
-  historyMd: string
+  historyMd: string,
+  actionLog: ActionLog = { actions: [] }
 ): string {
   const historySection = buildSpecHistorySection(historyMd)
 
@@ -248,6 +250,8 @@ export function buildImprovementSpecPrompt(
 - 경로: ${candidate.page}
 - 진단 근거: ${candidate.reason}
 - 근거 수치: ${candidate.evidence}
+
+${buildDeployedChangesSection(actionLog, candidate.page)}
 
 ${historySection}
 
@@ -282,9 +286,10 @@ ${historySection}
 export async function generateImprovementSpec(
   candidate: ImprovementSpecCandidate,
   historyMd: string,
-  apiKey: string
+  apiKey: string,
+  actionLog: ActionLog = { actions: [] }
 ): Promise<string> {
-  const prompt = buildImprovementSpecPrompt(candidate, historyMd)
+  const prompt = buildImprovementSpecPrompt(candidate, historyMd, actionLog)
 
   const response = await fetch(ANTHROPIC_API_URL, {
     method: 'POST',

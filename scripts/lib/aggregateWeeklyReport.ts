@@ -34,6 +34,7 @@ export interface CtrDeviation {
   segmentType: 'country' | 'device'
   segment: string
   segmentCtr: number
+  /** Query-level CTR of the whole page, so it is comparable with segmentCtr (not the page-level CTR) */
   overallCtr: number
   /** segmentCtr / overallCtr — less than 1 means under-performing in this segment */
   deviationRatio: number
@@ -253,6 +254,10 @@ export function aggregateWeeklyReport(
   // Key: `${path}::country::${country}` or `${path}::device::${device}`
   const segmentImpressions = new Map<string, number>()
   const segmentClicks = new Map<string, number>()
+  // Baseline for segments. GSC hides rare queries, so query rows miss most page-level clicks
+  // and a page-level baseline would make every segment look weak.
+  const queryImpressions = new Map<string, number>()
+  const queryClicks = new Map<string, number>()
 
   for (const day of sorted) {
     for (const page of day.pages) {
@@ -282,6 +287,9 @@ export function aggregateWeeklyReport(
     }
 
     for (const q of day.queries) {
+      queryImpressions.set(q.page, (queryImpressions.get(q.page) ?? 0) + q.impressions)
+      queryClicks.set(q.page, (queryClicks.get(q.page) ?? 0) + q.clicks)
+
       // Accumulate by (path, country) and (path, device) segments
       const countryKey = `${q.page}::country::${q.country}`
       const deviceKey = `${q.page}::device::${q.device}`
@@ -356,9 +364,9 @@ export function aggregateWeeklyReport(
     const segmentType = key.slice(firstSep + 2, secondSep) as 'country' | 'device'
     const segment = key.slice(secondSep + 2)
 
-    // Overall CTR for this page
-    const pageImpr = pageImpressions.get(path) ?? 0
-    const pageClk = pageClicks.get(path) ?? 0
+    // Overall query-level CTR for this page
+    const pageImpr = queryImpressions.get(path) ?? 0
+    const pageClk = queryClicks.get(path) ?? 0
     if (pageImpr === 0) continue
 
     const overallCtr = pageClk / pageImpr

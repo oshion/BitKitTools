@@ -52,3 +52,5 @@
 2026년 12월 3주차: 클릭 3→2건, 노출 858회, 세션 29→32건 / 클릭 발생: /baby/temperament-quiz/ 1·/ko/beer/hydrometer-temperature-correction/ 1 / (자동 생성 — 집계값만 기록, 해석과 결정은 /report-review에서 보완)
 
 2026년 12월 4주차: 클릭 2→5건, 노출 842회, 세션 32→42건 / 클릭 발생: /ko/travel/layover-connection-calculator/ 2·/travel/layover-connection-calculator/ 2·/baby/temperament-quiz/ 1 / (자동 생성 — 집계값만 기록, 해석과 결정은 /report-review에서 보완)
+
+2026년 12월 4주차: report-review 검증·결정 — 리포트 수치(클릭 5·노출 842·페이지별 세션 합 42)는 원본과 일치 / content-update 판정: EN layover 제목·설명(11-19) no-improvement(2회째, 접근 전환 임계 도달) — 페이지 합계 11-20~12-27 4클릭/1,424노출(0.28%, 12.5위), 기준 0/173, 그 이전 6/336(1.8%) → 문구 수정 재제안 금지 / 관찰: KO layover는 kept 판정 후 3/199(1.5%, 7.5위)로 기준값 1.15% 근처까지 내려옴 / 정리 후보 16개 전원 유지 / 자동 스펙 5건 거절 — homebrew-recipe-calculator·EN sleep-schedule(4주 평균 68위, 문구로 해결할 단계 아님), KO jwt-decoder(평균 46위·노출 11), EN layover 성장안(핵심인 EN 제목 변경은 11-19에 이미 배포, 효과 없음), KO layover 성장안(3주 연속 클릭 증가 근거가 이어지지 않음) / 파이프라인 수정: 주장 검사 오탐 4종, 기기·국가 CTR 비교 기준을 쿼리 단위로 통일, 색인 점검 URL에 끝 슬래시 적용(이전 '리디렉션'·'알 수 없음' 기록은 색인 문제의 근거가 아님), 스펙 프롬프트에 action-log 배포 이력 추가 / 홈 세션 21건은 검색 노출 1회·입력 0건이라 성과로 보지 않음(유입 경로 미수집)

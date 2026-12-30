@@ -21,7 +21,8 @@ import type { TopPagesHistory } from './lib/topPagesHistory'
 import { findConsecutiveTopPerformers } from './lib/topPagesHistory'
 import type { ProposalLog } from './lib/proposalTracking'
 import { findPendingProposal, findRejectedProposal, weeksPending } from './lib/proposalTracking'
-import { buildSpecHistorySection } from './lib/specHistorySection'
+import type { ActionLog } from './lib/detectStagnation'
+import { buildDeployedChangesSection, buildSpecHistorySection } from './lib/specHistorySection'
 import { describeAnthropicResponse, extractAnthropicText, isTruncated } from './lib/anthropicResponse'
 import type { ToolConfig } from '../src/types/tool'
 import { toolsConfig } from '../src/lib/config/tools-config'
@@ -203,7 +204,8 @@ export function buildImplementedFeaturesSection(page: string, tools: ToolConfig[
 export async function generateGrowthSpec(
   candidate: GrowthSpecCandidate,
   historyMd: string,
-  apiKey: string
+  apiKey: string,
+  actionLog: ActionLog = { actions: [] }
 ): Promise<string> {
   const historySection = buildSpecHistorySection(historyMd)
 
@@ -218,6 +220,8 @@ export async function generateGrowthSpec(
 - 근거 수치: ${candidate.evidence}
 
 ${buildImplementedFeaturesSection(candidate.page, toolsConfig)}
+
+${buildDeployedChangesSection(actionLog, candidate.page)}
 
 ${historySection}
 

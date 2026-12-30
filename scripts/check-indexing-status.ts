@@ -15,6 +15,8 @@
  * URLs that are already indexed (verdict=PASS) and older than 30 days are skipped,
  * unless they are covered by Rule 3.
  *
+ * All URLs use the canonical trailing-slash form (see lib/indexingUrls.ts).
+ *
  * Merge behaviour: existing entries for URLs NOT inspected in this run are
  * preserved unchanged (the file is read → merged → written, never fully replaced).
  *
@@ -33,6 +35,7 @@ import { resolve } from 'path'
 import { toolsConfig } from '../src/lib/config/tools-config'
 import { readActionLog } from './lib/detectStagnation'
 import { getGoogleAccessToken } from './lib/googleAuth'
+import { selectUrlsToCheck } from './lib/indexingUrls'
 import type { IndexingStatusMap } from './lib/titleExperimentReindex'
 
 // Re-export the shared type so consumers can import from this script's
@@ -53,8 +56,6 @@ const URL_INSPECTION_ENDPOINT =
 const DATA_DIR = resolve(process.cwd(), 'data')
 const STATUS_FILE = resolve(DATA_DIR, 'indexing-status.json')
 
-const DAYS_NEW_THRESHOLD = 30
-
 // ── API response type ─────────────────────────────────────────────────────────
 
 interface UrlInspectionApiResponse {
@@ -66,25 +67,6 @@ interface UrlInspectionApiResponse {
       lastCrawlTime?: string
     }
   }
-}
-
-// ── URL helpers ────────────────────────────────────────────────────────────────
-
-function enUrl(path: string): string {
-  return `${SITE_URL}${path}`
-}
-
-function koUrl(path: string): string {
-  return `${SITE_URL}/ko${path}`
-}
-
-// ── Date helpers ──────────────────────────────────────────────────────────────
-
-function isWithinDays(isoDateStr: string, days: number): boolean {
-  const date = new Date(isoDateStr)
-  const cutoff = new Date()
-  cutoff.setDate(cutoff.getDate() - days)
-  return date >= cutoff
 }
 
 // ── Persistence ────────────────────────────────────────────────────────────────
@@ -105,44 +87,6 @@ function loadExistingStatus(): IndexingStatusMap {
 function saveStatus(status: IndexingStatusMap): void {
   mkdirSync(DATA_DIR, { recursive: true })
   writeFileSync(STATUS_FILE, JSON.stringify(status, null, 2), 'utf-8')
-}
-
-// ── URL selection ─────────────────────────────────────────────────────────────
-
-function selectUrlsToCheck(existing: IndexingStatusMap): string[] {
-  const selected = new Set<string>()
-
-  // Rule 1: recently added tool pages (both locale variants)
-  for (const tool of toolsConfig) {
-    if (isWithinDays(tool.addedAt, DAYS_NEW_THRESHOLD)) {
-      const path = `/${tool.category}/${tool.slug}`
-      selected.add(enUrl(path))
-      selected.add(koUrl(path))
-    }
-  }
-
-  // Rule 2: URLs previously recorded as not indexed
-  for (const [url, entry] of Object.entries(existing)) {
-    if (entry.verdict !== 'PASS') {
-      selected.add(url)
-    }
-  }
-
-  // Rule 3: pages with a pending title-experiment reindex check.
-  // A "pending" entry is one with type='title-experiment' and no cooldownStartedAt —
-  // we keep checking until GSC reports a lastCrawlTime after deployedAt.
-  const actionLog = readActionLog()
-  for (const entry of actionLog.actions) {
-    if (entry.type === 'title-experiment' && entry.cooldownStartedAt === undefined) {
-      // Normalise path: strip trailing slash to match Rule 1's URL format
-      const rawPath = entry.page
-      const normPath = rawPath.endsWith('/') ? rawPath.slice(0, -1) : rawPath
-      selected.add(enUrl(normPath))
-      selected.add(koUrl(normPath))
-    }
-  }
-
-  return Array.from(selected)
 }
 
 // ── API call ───────────────────────────────────────────────────────────────────
@@ -197,7 +141,13 @@ async function main(): Promise<void> {
   }
 
   const existing = loadExistingStatus()
-  const urlsToCheck = selectUrlsToCheck(existing)
+  const urlsToCheck = selectUrlsToCheck({
+    existing,
+    tools: toolsConfig,
+    actionLog: readActionLog(),
+    siteUrl: SITE_URL,
+    now: new Date(),
+  })
 
   if (urlsToCheck.length === 0) {
     console.log(
@@ -228,6 +178,8 @@ async function main(): Promise<void> {
         lastCheckedAt: new Date().toISOString(),
         ...(result.lastCrawlTime !== undefined && { lastCrawlTime: result.lastCrawlTime }),
       }
+      // Drop the record made under the redirecting slashless URL
+      delete updated[url.replace(/\/$/, '')]
       console.log(
         `[check-indexing] ✓ ${url} — verdict: ${result.verdict}, coverageState: ${result.coverageState}${result.lastCrawlTime ? `, lastCrawlTime: ${result.lastCrawlTime}` : ''}`
       )
