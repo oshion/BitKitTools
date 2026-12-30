@@ -16,7 +16,7 @@
 import { spawnSync } from 'child_process'
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs'
 import { join, resolve } from 'path'
-import { buildLhciCollectArgs } from './lib/lighthouseAudit'
+import { buildLhciCollectArgs, medianScoresByUrl } from './lib/lighthouseAudit'
 import { findScoresBelowThreshold } from './lib/lighthouseThreshold'
 import type { PageLighthouseScore } from './lib/lighthouseThreshold'
 
@@ -116,8 +116,8 @@ function parseLhrFiles(): PageLighthouseScore[] {
 
   console.log(`[collect-lighthouse] Found ${lhrFiles.length} LHR file(s) in .lighthouseci/`)
 
-  // Group by URL (multiple runs → one file per URL in our case, numberOfRuns=1)
-  const scoresByUrl = new Map<string, PageLighthouseScore>()
+  // Each page is audited several times, one file per run
+  const runs: PageLighthouseScore[] = []
   const failedUrls: string[] = []
 
   for (const filename of lhrFiles) {
@@ -144,8 +144,7 @@ function parseLhrFiles(): PageLighthouseScore[] {
         seo: toPercent(lhr.categories.seo?.score),
       }
 
-      // If multiple runs produced multiple files for the same URL, keep the last one
-      scoresByUrl.set(url, score)
+      runs.push(score)
     } catch (err) {
       console.warn(`[collect-lighthouse] Could not extract scores from ${filename}:`, err)
       failedUrls.push(url)
@@ -158,7 +157,7 @@ function parseLhrFiles(): PageLighthouseScore[] {
     )
   }
 
-  const scores = Array.from(scoresByUrl.values())
+  const scores = medianScoresByUrl(runs)
 
   if (scores.length === 0) {
     console.error('[collect-lighthouse] No scores could be extracted. Aborting.')
