@@ -25,6 +25,7 @@ import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, write
 import { join, resolve } from 'path'
 import type { ProcessedDay } from './process-analytics'
 import { aggregateQueriesByPageAndQuery, aggregateWeeklyReport } from './lib/aggregateWeeklyReport'
+import { readActionLog } from './lib/detectStagnation'
 import { getWeeklyReportWindow } from './lib/weeklyReportWindow'
 import { findConcentratedPages, removeAuditSessions } from './lib/reportFacts'
 import { detectCtrAnomalies } from './lib/detectCtrAnomalies'
@@ -192,6 +193,7 @@ export async function generateWeeklySpecs(apiKey: string): Promise<WeeklySpecsRe
   const weeklyData = aggregateWeeklyReport(days)
   const allQueries = days.flatMap((d) => d.queries)
   const historyMd = readHistoryMd()
+  const actionLog = readActionLog()
   const sgePatterns = readSgeRiskPatterns()
   const asOf = new Date()
 
@@ -243,7 +245,7 @@ export async function generateWeeklySpecs(apiKey: string): Promise<WeeklySpecsRe
 
     for (const candidate of candidates) {
       await safeRunStep(`generateImprovementSpec(${candidate.page})`, async () => {
-        const spec = await generateImprovementSpec(candidate, historyMd, apiKey)
+        const spec = await generateImprovementSpec(candidate, historyMd, apiKey, actionLog)
         result.improvementSpecs.push(spec)
         const { log } = upsertProposal(
           proposals,
@@ -270,7 +272,7 @@ export async function generateWeeklySpecs(apiKey: string): Promise<WeeklySpecsRe
 
     for (const candidate of candidates) {
       await safeRunStep(`generateGrowthSpec(${candidate.page})`, async () => {
-        const spec = await generateGrowthSpec(candidate, historyMd, apiKey)
+        const spec = await generateGrowthSpec(candidate, historyMd, apiKey, actionLog)
         result.growthSpecs.push(spec)
         const { log } = upsertProposal(
           proposals,

@@ -285,7 +285,7 @@ function qualityFacts(input: ReportFactsInput): ReportFact[] {
     const overall = round1(deviation.overallCtr * 100)
     facts.push({
       id: `ctr-deviation:${deviation.path}:${deviation.segment}`,
-      text: `${deviation.path} ${deviation.segment}: CTR ${segment}% (전체 ${overall}%)`,
+      text: `${deviation.path} ${deviation.segment}: CTR ${segment}% (쿼리가 공개된 노출 기준, 페이지 전체 ${overall}%)`,
       values: [segment, overall],
       subjects: [deviation.path, deviation.segment],
       sample: 'small',
