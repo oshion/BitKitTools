@@ -1,76 +1,86 @@
 {
-  "https://bitkittools.com/developer/jwt-decoder": {
-    "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-29T10:13:04.557Z"
-  },
-  "https://bitkittools.com/ko/developer/jwt-decoder": {
-    "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-29T10:13:10.897Z"
-  },
-  "https://bitkittools.com/beer/hydrometer-temperature-correction": {
-    "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-29T10:13:17.256Z"
-  },
-  "https://bitkittools.com/ko/beer/hydrometer-temperature-correction": {
-    "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-29T10:13:23.619Z"
-  },
-  "https://bitkittools.com/beer/standard-drinks-calculator": {
-    "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-29T10:13:29.967Z"
-  },
-  "https://bitkittools.com/ko/beer/standard-drinks-calculator": {
-    "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-29T10:13:36.224Z"
-  },
-  "https://bitkittools.com/travel/layover-connection-calculator": {
-    "verdict": "NEUTRAL",
-    "coverageState": "Page with redirect",
-    "lastCheckedAt": "2026-12-29T10:13:42.586Z",
-    "lastCrawlTime": "2026-12-18T00:18:55Z"
-  },
-  "https://bitkittools.com/ko/travel/layover-connection-calculator": {
-    "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-29T10:13:48.929Z"
-  },
-  "https://bitkittools.com/travel/jetlag-recovery-calculator": {
-    "verdict": "NEUTRAL",
-    "coverageState": "Page with redirect",
-    "lastCheckedAt": "2026-12-29T10:13:55.328Z",
-    "lastCrawlTime": "2026-12-26T13:57:39Z"
-  },
-  "https://bitkittools.com/ko/travel/jetlag-recovery-calculator": {
-    "verdict": "NEUTRAL",
-    "coverageState": "Page with redirect",
-    "lastCheckedAt": "2026-12-29T10:14:01.681Z",
-    "lastCrawlTime": "2026-12-14T19:55:20Z"
-  },
-  "https://bitkittools.com/developer/json-to-sql": {
+  "https://bitkittools.com/developer/jwt-decoder/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCheckedAt": "2026-08-21T03:41:33.882Z",
-    "lastCrawlTime": "2026-07-30T09:49:00Z"
+    "lastCheckedAt": "2026-12-30T10:04:24.734Z",
+    "lastCrawlTime": "2026-12-13T04:56:04Z"
   },
-  "https://bitkittools.com/ko/developer/json-to-sql": {
-    "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-29T10:14:08.034Z"
+  "https://bitkittools.com/ko/developer/jwt-decoder/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:04:30.879Z",
+    "lastCrawlTime": "2026-12-13T09:00:21Z"
   },
-  "https://bitkittools.com/fun/chiikawa-personality-test": {
-    "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-29T10:14:14.358Z"
+  "https://bitkittools.com/beer/hydrometer-temperature-correction/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:04:37.129Z",
+    "lastCrawlTime": "2026-12-09T11:04:59Z"
   },
-  "https://bitkittools.com/ko/fun/chiikawa-personality-test": {
-    "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
-    "lastCheckedAt": "2026-12-29T10:14:20.703Z"
+  "https://bitkittools.com/ko/beer/hydrometer-temperature-correction/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:04:43.307Z",
+    "lastCrawlTime": "2026-12-22T14:27:17Z"
+  },
+  "https://bitkittools.com/beer/standard-drinks-calculator/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:04:49.510Z",
+    "lastCrawlTime": "2026-12-29T13:36:17Z"
+  },
+  "https://bitkittools.com/ko/beer/standard-drinks-calculator/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:04:55.759Z",
+    "lastCrawlTime": "2026-12-30T02:55:30Z"
+  },
+  "https://bitkittools.com/travel/layover-connection-calculator/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:05:01.907Z",
+    "lastCrawlTime": "2026-12-30T02:05:30Z"
+  },
+  "https://bitkittools.com/ko/travel/layover-connection-calculator/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:05:08.035Z",
+    "lastCrawlTime": "2026-12-30T09:54:02Z"
+  },
+  "https://bitkittools.com/travel/jetlag-recovery-calculator/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:05:14.473Z",
+    "lastCrawlTime": "2026-12-26T13:57:39Z"
+  },
+  "https://bitkittools.com/ko/travel/jetlag-recovery-calculator/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:05:20.842Z",
+    "lastCrawlTime": "2026-12-30T02:22:11Z"
+  },
+  "https://bitkittools.com/developer/json-to-sql/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:05:27.025Z",
+    "lastCrawlTime": "2026-12-29T12:21:17Z"
+  },
+  "https://bitkittools.com/ko/developer/json-to-sql/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:05:33.177Z",
+    "lastCrawlTime": "2026-12-30T08:01:30Z"
+  },
+  "https://bitkittools.com/fun/chiikawa-personality-test/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:05:39.370Z",
+    "lastCrawlTime": "2026-11-09T04:26:01Z"
+  },
+  "https://bitkittools.com/ko/fun/chiikawa-personality-test/": {
+    "verdict": "PASS",
+    "coverageState": "Submitted and indexed",
+    "lastCheckedAt": "2026-12-30T10:05:45.502Z",
+    "lastCrawlTime": "2026-12-28T21:06:01Z"
   }
 }

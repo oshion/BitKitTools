@@ -18,15 +18,30 @@
     {
       "dimensionValues": [
         {
-          "value": "/baby/temperament-quiz/"
+          "value": "/beer/homebrew-recipe-calculator/"
         }
       ],
       "metricValues": [
         {
-          "value": "0"
+          "value": "1"
         },
         {
           "value": "1"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "/"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "0.77777777777777779"
+        },
+        {
+          "value": "9"
         }
       ]
     },
@@ -42,21 +57,6 @@
         },
         {
           "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/travel/layover-connection-calculator/"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "0"
-        },
-        {
-          "value": "2"
         }
       ]
     }

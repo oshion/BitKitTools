@@ -21,7 +21,25 @@
     {
       "dimensionValues": [
         {
-          "value": "/travel/layover-connection-calculator/"
+          "value": "/"
+        },
+        {
+          "value": "first_visit"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "9"
+        },
+        {
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "/"
         },
         {
           "value": "page_view"
@@ -29,17 +47,107 @@
       ],
       "metricValues": [
         {
-          "value": "2"
+          "value": "9"
         },
         {
-          "value": "2"
+          "value": "9"
         }
       ]
     },
     {
       "dimensionValues": [
         {
-          "value": "/travel/layover-connection-calculator/"
+          "value": "/"
+        },
+        {
+          "value": "session_start"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "9"
+        },
+        {
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "/"
+        },
+        {
+          "value": "user_engagement"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "8"
+        },
+        {
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "/beer/homebrew-recipe-calculator/"
+        },
+        {
+          "value": "first_visit"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "1"
+        },
+        {
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "/beer/homebrew-recipe-calculator/"
+        },
+        {
+          "value": "page_view"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "1"
+        },
+        {
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "/beer/homebrew-recipe-calculator/"
+        },
+        {
+          "value": "session_start"
+        }
+      ],
+      "metricValues": [
+        {
+          "value": "1"
+        },
+        {
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "dimensionValues": [
+        {
+          "value": "/beer/homebrew-recipe-calculator/"
         },
         {
           "value": "tool_open"
@@ -47,17 +155,17 @@
       ],
       "metricValues": [
         {
-          "value": "2"
+          "value": "1"
         },
         {
-          "value": "2"
+          "value": "1"
         }
       ]
     },
     {
       "dimensionValues": [
         {
-          "value": "/baby/temperament-quiz/"
+          "value": "/ko/travel/layover-connection-calculator/"
         },
         {
           "value": "calculate"
@@ -75,96 +183,6 @@
     {
       "dimensionValues": [
         {
-          "value": "/baby/temperament-quiz/"
-        },
-        {
-          "value": "first_visit"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
-        },
-        {
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/baby/temperament-quiz/"
-        },
-        {
-          "value": "input_enter"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
-        },
-        {
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/baby/temperament-quiz/"
-        },
-        {
-          "value": "page_view"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
-        },
-        {
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/baby/temperament-quiz/"
-        },
-        {
-          "value": "session_start"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
-        },
-        {
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/baby/temperament-quiz/"
-        },
-        {
-          "value": "tool_open"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
-        },
-        {
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
           "value": "/ko/travel/layover-connection-calculator/"
         },
         {
@@ -212,24 +230,6 @@
           "value": "1"
         },
         {
-          "value": "2"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/ko/travel/layover-connection-calculator/"
-        },
-        {
-          "value": "scroll"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
-        },
-        {
           "value": "1"
         }
       ]
@@ -266,7 +266,7 @@
           "value": "1"
         },
         {
-          "value": "2"
+          "value": "1"
         }
       ]
     },
@@ -274,60 +274,6 @@
       "dimensionValues": [
         {
           "value": "/ko/travel/layover-connection-calculator/"
-        },
-        {
-          "value": "user_engagement"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
-        },
-        {
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/travel/layover-connection-calculator/"
-        },
-        {
-          "value": "first_visit"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
-        },
-        {
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/travel/layover-connection-calculator/"
-        },
-        {
-          "value": "session_start"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
-        },
-        {
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/travel/layover-connection-calculator/"
         },
         {
           "value": "user_engagement"
@@ -343,7 +289,7 @@
       ]
     }
   ],
-  "rowCount": 18,
+  "rowCount": 15,
   "metadata": {
     "currencyCode": "KRW",
     "timeZone": "Asia/Seoul"
