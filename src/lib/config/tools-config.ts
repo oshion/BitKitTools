@@ -1213,7 +1213,7 @@ export const toolsConfig: ToolConfig[] = [
     },
     description: {
       en: 'Is your layover long enough? Compare your connection time with the Minimum Connecting Time (MCT) at 22 major hubs, including JFK, LHR, DXB and SIN. Reference only; confirm with your airline.',
-      ko: '내 환승 시간이 충분한지 바로 확인하세요. 인천·나리타·두바이·싱가포르 등 22개 주요 허브 공항의 공식 최소환승시간(MCT)과 국내선·국제선 연결 유형별 기준으로 비교해 드립니다. 그 외 공항은 업계 일반 기준을 적용합니다. 참고용이며 실제 여부는 항공사에 확인하세요.',
+      ko: '내 환승 시간이 충분한지 바로 확인하세요. 인천·나리타·두바이·싱가포르 등 22개 주요 허브 공항의 최소환승시간(MCT) 참고값과 국내선·국제선 연결 유형별 기준으로 비교해 드립니다. 그 외 공항은 업계 일반 기준을 적용합니다. 참고용이며 실제 여부는 항공사에 확인하세요.',
     },
     keywords: {
       en: [

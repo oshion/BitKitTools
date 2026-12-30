@@ -293,3 +293,12 @@ describe('chiikawa-personality-test entry', () => {
     expect(referrers).toEqual([])
   })
 })
+
+describe('layover-connection-calculator MCT source wording', () => {
+  // airportMctData.ts is compiled from third-party guides, not from the airports themselves
+  it('does not call the airport values official', () => {
+    const layover = getToolBySlug('travel', 'layover-connection-calculator')
+    expect(layover?.description.ko).not.toContain('공식 최소환승시간')
+    expect(layover?.description.en).not.toMatch(/official/i)
+  })
+})
