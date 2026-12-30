@@ -33,7 +33,7 @@ export type AirportMctEntry = {
    */
   mctMinutesByConnectionType: Partial<Record<ConnectionType, number>>
   /** Short human-readable name of the data source */
-  sourceName: string
+  sourceName: { en: string; ko: string }
   /** URL of the data source for display in the UI */
   sourceUrl: string
 }
@@ -56,13 +56,19 @@ export const DEFAULT_MCT_MINUTES_BY_CONNECTION_TYPE: Record<ConnectionType, numb
 }
 
 const SKYSONAR_SOURCE = {
-  sourceName: 'SkySonar (citing IATA/OAG MCT standards, June 2026)',
+  sourceName: {
+    en: 'SkySonar (citing IATA/OAG MCT standards, June 2026)',
+    ko: 'SkySonar (IATA·OAG MCT 기준 인용, 2026년 6월)',
+  },
   sourceUrl:
     'https://skysonar.com/en-us/guides/travel-knowledge/connecting-flight-buffer-time-minimum-airport',
 }
 
 const MCT_SITE_SOURCE = (code: string) => ({
-  sourceName: 'minimumconnectiontime.com (citing IATA, July 2026)',
+  sourceName: {
+    en: 'minimumconnectiontime.com (citing IATA, July 2026)',
+    ko: 'minimumconnectiontime.com (IATA 인용, 2026년 7월)',
+  },
   sourceUrl: `https://minimumconnectiontime.com/airport/${code}`,
 })
 
