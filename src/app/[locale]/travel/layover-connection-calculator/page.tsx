@@ -112,7 +112,25 @@ export default async function LayoverConnectionCalculatorPage({ params }: Props)
         </p>
         {isKo ? (
           <p className="text-base text-neutral-300 leading-relaxed">
-            MCT(최소 환승 시간) 데이터는{' '}
+            공항별 MCT(최소 환승 시간)는 IATA·OAG 기준을 인용한 공개 자료인{' '}
+            <a
+              href="https://skysonar.com/en-us/guides/travel-knowledge/connecting-flight-buffer-time-minimum-airport"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-neutral-400 hover:text-neutral-300 underline underline-offset-2 transition-colors"
+            >
+              SkySonar
+            </a>
+            와{' '}
+            <a
+              href="https://minimumconnectiontime.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-neutral-400 hover:text-neutral-300 underline underline-offset-2 transition-colors"
+            >
+              minimumconnectiontime.com
+            </a>
+            에서 정리한 참고값이며, 각 공항에서 직접 제공받은 수치가 아닙니다. MCT의 개념은{' '}
             <a
               href="https://www.iata.org/en/publications/manuals/station-standard-minimum-connecting-time-mct/"
               target="_blank"
@@ -120,13 +138,32 @@ export default async function LayoverConnectionCalculatorPage({ params }: Props)
               className="text-neutral-400 hover:text-neutral-300 underline underline-offset-2 transition-colors"
             >
               IATA 권고 사항 1670
-            </a>{' '}
-            및 공항별 공식 데이터를 기반으로 한 정적 참조 테이블입니다. 실시간 데이터가 아니므로,
-            실제 예약 전에 항공사 또는 공항 공식 채널에서 최신 MCT를 확인하시기 바랍니다.
+            </a>
+            을 따릅니다. 항공사·터미널에 따라 값이 다르고 실시간 데이터도 아니므로, 예약 전에
+            항공사에서 최신 MCT를 확인하시기 바랍니다.
           </p>
         ) : (
           <p className="text-base text-neutral-300 leading-relaxed">
-            The MCT data in this tool is a static reference table derived from{' '}
+            The airport values in this tool are reference figures compiled from published guides
+            that cite IATA and OAG standards:{' '}
+            <a
+              href="https://skysonar.com/en-us/guides/travel-knowledge/connecting-flight-buffer-time-minimum-airport"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-neutral-400 hover:text-neutral-300 underline underline-offset-2 transition-colors"
+            >
+              SkySonar
+            </a>{' '}
+            and{' '}
+            <a
+              href="https://minimumconnectiontime.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-neutral-400 hover:text-neutral-300 underline underline-offset-2 transition-colors"
+            >
+              minimumconnectiontime.com
+            </a>
+            . They were not supplied by the airports themselves. The MCT concept follows{' '}
             <a
               href="https://www.iata.org/en/publications/manuals/station-standard-minimum-connecting-time-mct/"
               target="_blank"
@@ -134,10 +171,9 @@ export default async function LayoverConnectionCalculatorPage({ params }: Props)
               className="text-neutral-400 hover:text-neutral-300 underline underline-offset-2 transition-colors"
             >
               IATA Recommended Practice 1670
-            </a>{' '}
-            and per-airport official sources. This is not a live data feed — MCT values can
-            change without notice, so always verify with your airline or the airport before
-            booking a tight connection.
+            </a>
+            . Values differ by airline and terminal and can change without notice, so always
+            verify with your airline before booking a tight connection.
           </p>
         )}
       </section>
