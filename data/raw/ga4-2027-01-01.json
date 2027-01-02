@@ -2,15 +2,18 @@
   "dimensionHeaders": [
     {
       "name": "pagePath"
+    },
+    {
+      "name": "eventName"
     }
   ],
   "metricHeaders": [
     {
-      "name": "bounceRate",
-      "type": "TYPE_FLOAT"
+      "name": "sessions",
+      "type": "TYPE_INTEGER"
     },
     {
-      "name": "sessions",
+      "name": "eventCount",
       "type": "TYPE_INTEGER"
     }
   ],
@@ -19,101 +22,86 @@
       "dimensionValues": [
         {
           "value": "/"
+        },
+        {
+          "value": "first_visit"
         }
       ],
       "metricValues": [
         {
-          "value": "1"
+          "value": "9"
         },
         {
-          "value": "1"
+          "value": "9"
         }
       ]
     },
     {
       "dimensionValues": [
         {
-          "value": "/baby/growth-percentile/"
+          "value": "/"
+        },
+        {
+          "value": "page_view"
         }
       ],
       "metricValues": [
         {
-          "value": "1"
+          "value": "9"
         },
         {
-          "value": "1"
+          "value": "9"
         }
       ]
     },
     {
       "dimensionValues": [
         {
-          "value": "/beer/bac-calculator/"
+          "value": "/"
+        },
+        {
+          "value": "session_start"
         }
       ],
       "metricValues": [
         {
-          "value": "1"
+          "value": "9"
         },
         {
-          "value": "1"
+          "value": "9"
         }
       ]
     },
     {
       "dimensionValues": [
         {
-          "value": "/developer/json-formatter/"
+          "value": "/"
+        },
+        {
+          "value": "user_engagement"
         }
       ],
       "metricValues": [
         {
-          "value": "1"
+          "value": "9"
         },
         {
-          "value": "1"
+          "value": "9"
         }
       ]
     },
     {
       "dimensionValues": [
         {
-          "value": "/ko/travel/layover-connection-calculator/"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "1"
+          "value": "/"
         },
         {
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/travel/flight-delay-compensation/"
+          "value": "scroll"
         }
       ],
       "metricValues": [
         {
           "value": "1"
-        },
-        {
-          "value": "1"
-        }
-      ]
-    },
-    {
-      "dimensionValues": [
-        {
-          "value": "/baby/temperament-quiz/"
-        }
-      ],
-      "metricValues": [
-        {
-          "value": "0"
         },
         {
           "value": "1"
@@ -121,7 +109,7 @@
       ]
     }
   ],
-  "rowCount": 7,
+  "rowCount": 5,
   "metadata": {
     "currencyCode": "KRW",
     "timeZone": "Asia/Seoul"
